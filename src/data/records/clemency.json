@@ -12,7 +12,7 @@
    "page": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present"
   }
  ],
- "fetched": "2026-11-16",
+ "fetched": "2026-11-23",
  "terms": {
   "biden": {
    "pardons": 80,
@@ -63,10 +63,10 @@
    "period": "48 mos."
   },
   "trump-2025": {
-   "pardons": 139,
+   "pardons": 140,
    "commutations": 28,
    "remissions": 0,
-   "period": "through 2026-11-16",
+   "period": "through 2026-11-23",
    "proclamations": [
     {
      "date": "2025-01-20",
